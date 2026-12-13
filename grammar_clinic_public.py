@@ -912,7 +912,11 @@ elif selected_main_nav == t["menu_clinic"] and selected_display_name:
                     lang_rule = "모든 답변은 한자(漢字)나 영어를 절대 섞지 말고 오직 '자연스러운 한글(한국어)'로만 작성하세요. 문법 용어도 무조건 한글로만 적으세요."
                 else:
                     lang_rule = f"CRITICAL: You MUST answer entirely in {current_lang}. 모든 답변은 반드시 {current_lang}로 작성하세요. (한국어 문법 용어는 한글로 표기하고 {current_lang} 번역 병기)"
+
+
                 
+                available_rooms = ", ".join(grammar_meta_words)
+
                 
                 system_instruction = f"""
                 당신은 외국인에게 한국어를 가르치는 친절한 전문 강사입니다.
